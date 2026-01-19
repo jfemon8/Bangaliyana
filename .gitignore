@@ -87,3 +87,4 @@ publish-*/
 # Environment files
 .env
 .env.*
+nul_
