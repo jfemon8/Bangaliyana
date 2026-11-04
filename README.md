@@ -62,22 +62,6 @@
 
 ---
 
-## 🌐 Live Demo
-
-<div align="center">
-
-### 👉 [https://bangaliyana.bsite.net](https://bangaliyana.bsite.net) 👈
-
-<br/>
-
-| 🔐 **Demo Credentials** |                     |
-| :---------------------- | :------------------ |
-| **Admin Email**         | `emontwo@gmail.com` |
-| **Password**            | `Emon@123`          |
-
-</div>
-
----
 
 ## ✨ Features
 
